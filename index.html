@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyla's Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Raleway:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    h1, h2, h3, h4 { font-family: 'Raleway', sans-serif; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-yellow-100 via-pink-100 to-red-100 text-gray-900">
+
+  <!-- Sidebar -->
+  <aside class="fixed top-0 left-0 h-full w-64 bg-white/90 shadow-lg p-6 hidden md:block backdrop-blur">
+    <div class="flex flex-col items-center text-center">
+      <img src="Profile.jpg" alt="Profile Picture" class="w-32 h-32 rounded-full border-4 border-pink-400 shadow-lg">
+      <h2 class="mt-4 text-xl font-bold text-red-800">Kyla Obcemia Danila</h2>
+      <p class="text-gray-600">BSIS - 3RD YEAR</p>
+    </div>
+
+    <nav class="mt-10 space-y-3 text-gray-800 font-medium">
+      <a href="#profile" class="block hover:text-red-600">Profile</a>
+      <a href="#about" class="block hover:text-red-600">About</a>
+      <a href="#background" class="block hover:text-red-600">Background Story</a>
+      <a href="#education" class="block hover:text-red-600">Education</a>
+      <a href="#loves" class="block hover:text-red-600">Things I Love</a>
+      <a href="#contact" class="block hover:text-red-600">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="md:ml-64">
+
+    <!-- Facebook-style Profile -->
+    <section id="fb-profile" class="relative bg-white shadow-lg rounded-lg overflow-hidden mx-6 mt-6">
+      <!-- Cover Photo -->
+      <div class="h-48 bg-gradient-to-r from-pink-300 via-yellow-200 to-red-300 relative">
+        <img src="CoverPhoto.jpg" alt="Cover Photo" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Profile Info -->
+      <div class="p-6 relative">
+        <!-- Profile Picture -->
+        <div class="absolute -top-16 left-6">
+          <img src="Profile.jpg" alt="Profile Picture" class="w-32 h-32 rounded-full border-4 border-white shadow-lg">
+        </div>
+
+        <div class="ml-40">
+          <h2 class="text-2xl font-bold text-red-800">Kyla Obcemia Danila</h2>
+          <p class="text-gray-600">✨ Chasing Peace | Student | Dreamer ✨</p>
+
+          <!-- Buttons -->
+          <div class="mt-4 flex space-x-3">
+            <a href="https://facebook.com/" target="_blank" 
+               class="bg-blue-600 text-white px-4 py-2 rounded-lg shadow hover:bg-blue-700 transition">
+              Add Friend
+            </a>
+            <a href="#contact" 
+               class="bg-gray-200 text-gray-800 px-4 py-2 rounded-lg shadow hover:bg-gray-300 transition">
+              Message
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl font-extrabold text-red-700 mb-4">About Me</h2>
+        <p class="text-gray-700 leading-relaxed">Hi! I’m Kyla, 20 years old, and I live in Sariaya, Quezon. I’m currently a 3rd year student, and since I don’t have work yet—and I honestly don’t remember all the achievements I’ve received—I just want to share a little about myself.</p>
+         
+         <p>My main goal is to give back to my family and eventually build a life in another country. I dream of living in a calm and peaceful place where I can enjoy freedom and live with a clear mind. I’m also passionate about traveling—seeing the beauty of the world and experiencing different cultures inspires me. Since I don’t have work experience yet, for now I simply want to express my goals and interests in life, while staying determined to grow, explore opportunities, and create a future that will make my loved ones proud.</p>
+      </div>
+    </section>
+
+    <!-- Background Story -->
+    <section id="background" class="py-16 px-6 bg-gradient-to-r from-yellow-100 via-pink-200 to-red-200">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-extrabold text-red-700 mb-10">My Background Story</h2>
+
+        <div class="space-y-6 text-left text-gray-800 leading-relaxed">
+          <p>In my teenage years, life felt like a roller coaster—full of mixed emotions I could hardly explain. 
+          I can be the loudest and most talkative friend you’ll ever have, yet when I’m at home, I turn into the quiet girl who spends time alone in a dark room. 
+          School became my safe place; during junior high, all I wanted was to go to school, where I could be myself, laugh freely, and escape the silence of my room.</p>
+
+          <p>Even though I came from a big and loud family, I often felt alone. Since Grade 3, my parents had to leave and work in another place to provide for us, 
+          and from that moment, I started learning independence. I did my schoolwork on my own, washed my clothes, ironed my uniforms, 
+          and even experienced eating meals by myself at home.</p>
+
+          <p>Deep inside, I carry sadness that not everyone can see. People know me as the friendly, talkative girl—the one who makes others laugh— 
+          but behind that, there are feelings I often keep hidden.</p>
+
+          <p>There were days I felt the weight of loneliness, but those experiences also taught me strength, resilience, and responsibility at such a young age. 
+          They shaped me into someone who can stand on her own while still holding on to the hope of brighter days ahead.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="py-16 px-6 bg-white/70">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-extrabold text-red-700 mb-10 text-center">My Education</h2>
+        
+        <ol class="relative border-l border-red-300 space-y-8">
+          <li class="ml-6">
+            <span class="absolute -left-3 flex items-center justify-center w-6 h-6 bg-red-500 rounded-full ring-8 ring-red-100"></span>
+            <h3 class="font-semibold text-lg text-red-800">Kindergarten 2010-2011</h3>
+            <p class="text-gray-700 text-sm">Lutucan - Day Care Center</p>
+          </li>
+          <li class="ml-6">
+            <span class="absolute -left-3 flex items-center justify-center w-6 h-6 bg-red-500 rounded-full ring-8 ring-red-100"></span>
+            <h3 class="font-semibold text-lg text-red-800">Elementary School 2011-2017</h3>
+            <p class="text-gray-700 text-sm">Lutucan Central School</p>
+          </li>
+          <li class="ml-6">
+            <span class="absolute -left-3 flex items-center justify-center w-6 h-6 bg-red-500 rounded-full ring-8 ring-red-100"></span>
+            <h3 class="font-semibold text-lg text-red-800">Junior High School 2017-2021</h3>
+            <p class="text-gray-700 text-sm">Lutucan Integrated National High School</p>
+          </li>
+          <li class="ml-6">
+            <span class="absolute -left-3 flex items-center justify-center w-6 h-6 bg-red-500 rounded-full ring-8 ring-red-100"></span>
+            <h3 class="font-semibold text-lg text-red-800">Senior High School 2021-2023</h3>
+            <p class="text-gray-700 text-sm">Manuel S. Enverga University Foundation Inc. - Candelaria</p>
+          </li>
+          <li class="ml-6">
+            <span class="absolute -left-3 flex items-center justify-center w-6 h-6 bg-red-500 rounded-full ring-8 ring-red-100"></span>
+            <h3 class="font-semibold text-lg text-red-800">College (Current)</h3>
+            <p class="text-gray-700 text-sm">Lyceum de San Pablo</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Things I Love -->
+    <section id="loves" class="py-16 px-6 bg-gradient-to-r from-pink-100 via-yellow-100 to-red-100">
+      <div class="max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl font-extrabold text-red-700 mb-10">Things I Love</h2>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white/80 rounded-xl p-6 shadow-lg hover:shadow-xl transition">
+            <p class="text-4xl mb-3">🌅</p>
+            <h3 class="font-bold text-lg text-red-800">Sunsets & Sunrises</h3>
+            <p class="text-gray-600 text-sm">They remind me that every ending can be a new beginning. A sunset shows me that no matter how tough the day was, it can still end beautifully. And a sunrise reminds me that each morning is a fresh chance to heal, grow, and continue chasing my dreams with hope.</p>
+          </div>
+          <div class="bg-white/80 rounded-xl p-6 shadow-lg hover:shadow-xl transition">
+            <p class="text-4xl mb-3">🌊</p>
+            <h3 class="font-bold text-lg text-red-800">Ocean Waves</h3>
+            <p class="text-gray-600 text-sm">The waves of the sea brings me calmness and peace of mind. Each wave feels like it washes away my worries, reminding me that life, just like the ocean, has its flow. The endless horizon gives me comfort, teaching me that even in moments of silence, there is beauty, strength, and freedom.</p>
+          </div>
+          <div class="bg-white/80 rounded-xl p-6 shadow-lg hover:shadow-xl transition">
+            <p class="text-4xl mb-3">🎶</p>
+            <h3 class="font-bold text-lg text-red-800">Music</h3>
+            <p class="text-gray-600 text-sm">Music is a way to express emotions and clear my thoughts when life feels heavy. Each song speaks in ways I sometimes cannot, turning pain into peace and silence into meaning. It has always been by my side whenever I needed comfort, reminding me that even in my loneliest moments, I can always find a voice through songs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-gradient-to-r from-pink-200 via-yellow-100 to-red-300 text-gray-900">
+      <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+        
+        <!-- Left Side (Form) -->
+        <div class="bg-white/80 rounded-2xl shadow-lg p-8 backdrop-blur">
+          <h3 class="text-3xl font-extrabold mb-4 text-red-800">Contact Me</h3>
+          <p class="text-gray-700 mb-8">Feel free to reach out if you’d like to connect, share ideas, or work on projects together.</p>
+          
+          <form action="#" method="POST" class="space-y-5">
+            <div>
+              <label class="block mb-2 text-sm font-medium">Your name</label>
+              <input type="text" placeholder="Full name" class="w-full px-4 py-3 rounded-lg bg-pink-50 border border-pink-200 focus:ring-2 focus:ring-red-400 outline-none">
+            </div>
+            
+            <div>
+              <label class="block mb-2 text-sm font-medium">Email</label>
+              <input type="email" placeholder="you@example.com" class="w-full px-4 py-3 rounded-lg bg-pink-50 border border-pink-200 focus:ring-2 focus:ring-red-400 outline-none">
+            </div>
+            
+            <div>
+              <label class="block mb-2 text-sm font-medium">Message</label>
+              <textarea rows="4" placeholder="Hi Kyla — I saw your portfolio..." class="w-full px-4 py-3 rounded-lg bg-pink-50 border border-pink-200 focus:ring-2 focus:ring-red-400 outline-none"></textarea>
+            </div>
+            
+            <button type="submit" class="w-full bg-red-500 hover:bg-red-600 text-white py-3 rounded-lg font-semibold transition">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Side (Contact Info) -->
+        <div class="bg-white/80 rounded-2xl shadow-lg p-8 backdrop-blur flex flex-col justify-center">
+          <h4 class="text-2xl font-bold mb-6 text-red-800">Get in Touch</h4>
+          
+          <p class="mb-4"><span class="font-semibold">Phone:</span> 09926172925 / 09318113339</p>
+          <p class="mb-4"><span class="font-semibold">Email:</span> kdanila_lstu@mstip.edu.ph</p>
+          
+          <div class="flex space-x-6 mt-6">
+            <a href="mailto:kdanila_lstu@mstip.edu.ph" class="flex items-center space-x-2 hover:text-red-600">
+              ✉️ <span>Email</span>
+            </a>
+            <a href="https://facebook.com/" target="_blank" class="flex items-center space-x-2 hover:text-red-600">
+              📘 <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white text-center py-4 mt-10">
+          <p class="text-sm">&copy; 2025 Kyla Obcemia Danila. Portfolio of ideas and growth.</p>
+        </footer>
+
+      </main>
+    </body>
+    </html>
